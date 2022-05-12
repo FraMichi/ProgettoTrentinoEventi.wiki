@@ -24,8 +24,6 @@ alloggi oltre a poter rispondere ad eventuali recensioni.
 Dopo una discussione nel meeting, è stato deciso di adottare la strategia "Git Feature Branch Workflow", date anche le dimensioni ridotte del gruppo e del progetto
 ### Product Backlog
 https://github.com/FraMichi/ProgettoTrentinoEventi/blob/main/Milestone_4.pdf
-|1|2|3|4|
-|ciao|ciao|ciao|ciao|
 ### Definition of Done
 Durante il primo meeting abbiamo discusso diverse definiton of done, portandoci a queste conclusioni:
 * il codice è stato scritto e adeguatamente commentato;
