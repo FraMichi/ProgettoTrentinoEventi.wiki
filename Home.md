@@ -43,7 +43,7 @@ Durante il primo meeting abbiamo discusso diverse definiton of done, portandoci 
 
 ## Sprint \#1
 
-###Goal
+### Goal
 L'obiettivo del primo sprint è quello di creare un'applicazione che fornisca le funzionalità minime. In particolare:
 * la possibilità ai gestori di caricare alloggi ed eventi;
 * la possibilità agli utenti di visualizzarli;
