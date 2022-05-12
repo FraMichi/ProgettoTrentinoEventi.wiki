@@ -28,7 +28,7 @@ alloggi oltre a poter rispondere ad eventuali recensioni.
 ### Organizzazione repository
 
 ### Strategia di branching
-Dopo una discussione nel meeting, è stato deciso di adottare la strategia "Git Feature Branch Workflow", date anche le dimensioni ridotte del gruppo e del progetto
+Dopo una discussione nel meeting, è stato deciso di adottare la strategia "Git Feature Branch Workflow", date anche le dimensioni ridotte del gruppo e del progetto.
 
 ### Product Backlog
 https://github.com/FraMichi/ProgettoTrentinoEventi/blob/main/Milestone_4.pdf
@@ -39,7 +39,7 @@ Durante il primo meeting abbiamo discusso diverse definiton of done, portandoci 
 * il codice è stato testato;
 * il codice è stato caricato sul sistema di controllo di versione distribuito;
 * la documentazione è stata prodotta e revisionata dai membri del team;
-* i criteri di accettazione delle user story sono soddisfatti;
+* i criteri di accettazione delle user story sono soddisfatti.
 
 ## Sprint \#1
 
@@ -49,10 +49,10 @@ L'obiettivo del primo sprint è quello di creare un'applicazione che fornisca le
 * la possibilità ai gestori di caricare alloggi ed eventi;
 * la possibilità agli utenti di visualizzarli;
 * la possibilità agli utenti di iscriversi/disiscriversi dagli eventi;
-* la possibilità agli utenti di prenotare/annullare prenotazione degli alloggi;
+* la possibilità agli utenti di prenotare/annullare prenotazione degli alloggi.
 
 ### Sprint Planning
-Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con tabella e burndown chart)
+Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con tabella e burndown chart
 ### Test cases
 Inserire link allo spreadsheet dei test cases per lo sprint
 ### Sprint review
