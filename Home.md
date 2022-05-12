@@ -21,9 +21,16 @@ alloggi oltre a poter rispondere ad eventuali recensioni.
 ## Sezione generale
 ### Organizzazione repository
 ### Strategia di branching
+Dopo una discussione nel meeting, è stato deciso di adottare la strategia "Git Feature Branch Workflow", date anche le dimensioni ridotte del gruppo e del progetto
 ### Product Backlog
 https://github.com/FraMichi/ProgettoTrentinoEventi/blob/main/Milestone_4.pdf
 ### Definition of Done
+Durante il primo meeting abbiamo discusso diverse definiton of done, portandoci a queste conclusioni:
+* il codice è stato scritto e adeguatamente commentato;
+* il codice è stato testato;
+* il codice è stato caricato sul sistema di controllo di versione distribuito;
+* la documentazione è stata prodotta e revisionata dai membri del team;
+* i criteri di accettazione delle user story sono soddisfatti;
 
 ## Sprint \#1
 ## Sprint \#2
