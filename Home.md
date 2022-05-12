@@ -45,6 +45,7 @@ Durante il primo meeting abbiamo discusso diverse definiton of done, portandoci 
 
 ### Goal
 L'obiettivo del primo sprint è quello di creare un'applicazione che fornisca le funzionalità minime. In particolare:
+* la possibilità di effettuare il login/logout;
 * la possibilità ai gestori di caricare alloggi ed eventi;
 * la possibilità agli utenti di visualizzarli;
 * la possibilità agli utenti di iscriversi/disiscriversi dagli eventi;
