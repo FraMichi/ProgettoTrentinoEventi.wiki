@@ -50,4 +50,15 @@ L'obiettivo del primo sprint è quello di creare un'applicazione che fornisca le
 * la possibilità agli utenti di visualizzarli;
 * la possibilità agli utenti di iscriversi/disiscriversi dagli eventi;
 * la possibilità agli utenti di prenotare/annullare prenotazione degli alloggi;
+
+### Sprint Planning
+
+### Test cases
+
+### Sprint review
+
+### Product Backlog refinement
+
+### Sprint retrospective
+
 ## Sprint \#2
