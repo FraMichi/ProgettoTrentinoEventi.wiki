@@ -1,10 +1,13 @@
 # Trentino Eventi
+
 ## Sezione Introduttiva
+
 ### Team Members
 * Thomas Lazzerini, thomas.lazzerini@studenti.unitn.it, TLZ2000
 * Samuele Cappelletti, samuele.cappelletti@studenti.unitn.it, SamueleCappelletti
 * Alice Debbia, alice.debbia@studenti.unitn.it, alidebbia
 * Francesca Michieletto, f.michieletto@studenti.unitn.it, FraMichi
+
 ### Project Idea
 L’applicazione TRENTINO EVENTI è pensata per progettare vacanze sul territorio trentino. I turisti potranno utilizzare
 l’applicazione per visualizzare gli eventi in corso sul territorio e gli alloggi disponibili. Se il turista è registrato alla
@@ -14,16 +17,22 @@ cosa, potrà lasciare delle recensioni agli eventi a cui ha partecipato e agli a
 anche ai gestori la possibilità di pubblicare annunci per i propri eventi e mettere a disposizione i loro alloggi, in modo che
 possano essere prenotati dai turisti. Il gestore potrà annullare gli eventi da lui creati e togliere la disponibilità dei suoi
 alloggi oltre a poter rispondere ad eventuali recensioni.
+
 ### Links
 * GitHub Repository: https://github.com/FraMichi/ProgettoTrentinoEventi
 * Apiary: TBD
 * Heroku: TBD
+
 ## Sezione generale
+
 ### Organizzazione repository
+
 ### Strategia di branching
 Dopo una discussione nel meeting, è stato deciso di adottare la strategia "Git Feature Branch Workflow", date anche le dimensioni ridotte del gruppo e del progetto
+
 ### Product Backlog
 https://github.com/FraMichi/ProgettoTrentinoEventi/blob/main/Milestone_4.pdf
+
 ### Definition of Done
 Durante il primo meeting abbiamo discusso diverse definiton of done, portandoci a queste conclusioni:
 * il codice è stato scritto e adeguatamente commentato;
@@ -33,4 +42,9 @@ Durante il primo meeting abbiamo discusso diverse definiton of done, portandoci 
 * i criteri di accettazione delle user story sono soddisfatti;
 
 ## Sprint \#1
+
+###Goal
+L'obiettivo del primo sprint è quello di creare un'applicazione che fornisca le funzioni minime. In particolare:
+* la possibilità ai gestori di caricare alloggi ed eventi;
+* la possibilità agli utenti di visualizzarli;
 ## Sprint \#2
