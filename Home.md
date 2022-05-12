@@ -22,7 +22,7 @@ alloggi oltre a poter rispondere ad eventuali recensioni.
 ### Organizzazione repository
 ### Strategia di branching
 ### Product Backlog
-https://github.com/TLZ2000/ProgettoIngSW2/blob/master/main.pdf
+https://github.com/FraMichi/ProgettoTrentinoEventi/blob/main/Milestone_4.pdf
 ### Definition of Done
 
 ## Sprint \#1
