@@ -3,10 +3,10 @@
 ## Sezione Introduttiva
 
 ### Team Members
-* Thomas Lazzerini, thomas.lazzerini@studenti.unitn.it, TLZ2000
-* Samuele Cappelletti, samuele.cappelletti@studenti.unitn.it, SamueleCappelletti
-* Alice Debbia, alice.debbia@studenti.unitn.it, alidebbia
-* Francesca Michieletto, f.michieletto@studenti.unitn.it, FraMichi
+* Thomas Lazzerini, 209325, TLZ2000
+* Samuele Cappelletti, 209195, SamueleCappelletti
+* Alice Debbia, 193433, alidebbia
+* Francesca Michieletto, 188786, FraMichi
 
 ### Project Idea
 L’applicazione TRENTINO EVENTI è pensata per progettare vacanze sul territorio trentino. I turisti potranno utilizzare
