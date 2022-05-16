@@ -58,6 +58,8 @@ Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con
 * Gli alloggi verranno inizialmente considerati singolarmente, successivamente daremo al gestore la possibilità di caricare più alloggi dello stesso tipo (es. camere di albergo);
 * Manca la user story relativa all'eliminazione di una recensione, il turista potrebbe voler eliminare una recensione dopo averla pubblicata;
 
+https://docs.google.com/spreadsheets/d/1Z17mLM6Kz3b_PHHOSKuqEDz9Aw28E8fes8xOSAoQhUc/edit#gid=0 link allo Sprint Backlog
+
 ### Test cases
 Inserire link allo spreadsheet dei test cases per lo sprint
 ### Sprint review
