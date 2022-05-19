@@ -20,8 +20,8 @@ alloggi oltre a poter rispondere ad eventuali recensioni.
 
 ### Links
 * GitHub Repository: https://github.com/FraMichi/ProgettoTrentinoEventi
-* Apiary: TBD
-* Heroku: TBD
+* Apiary: https://trentinoeventi1.docs.apiary.io/
+* Heroku: https://trentino-eventi.herokuapp.com
 
 ## Sezione generale
 
