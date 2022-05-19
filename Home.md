@@ -56,7 +56,6 @@ Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con
 * Manca la user story relativa alla registrazione dell'utente, dunque la inseriamo all'interno dello sviluppo della user story 1. login;
 * Per quanto riguarda la pagina di selezione del periodo per la ricerca di eventi/alloggi realizzeremo una prima versione in cui l'utente può selezionare la data di inizio e la data di fine e, se alla fine del secondo sprint avremo tempo, realizzeremo la selezione del periodo direttamente sul calendario;
 * Gli alloggi verranno inizialmente considerati singolarmente, successivamente daremo al gestore la possibilità di caricare più alloggi dello stesso tipo (es. camere di albergo);
-* Manca la user story relativa all'eliminazione di una recensione, il turista potrebbe voler eliminare una recensione dopo averla pubblicata;
 
 https://docs.google.com/spreadsheets/d/1Z17mLM6Kz3b_PHHOSKuqEDz9Aw28E8fes8xOSAoQhUc/edit#gid=0 link allo Sprint Backlog
 
@@ -66,6 +65,8 @@ Inserire link allo spreadsheet dei test cases per lo sprint
 Commentare aspetti rilevanti del meeting: demo e discussione successiva
 ### Product Backlog refinement
 Commentare aspetti rilevanti del meeting e variazioni al product backlog
+
+* Manca la user story relativa all'eliminazione di una recensione, il turista potrebbe voler eliminare una recensione dopo averla pubblicata;
 ### Sprint retrospective
 Commentare conclusioni del meeting, cosa ha funzionato, cosa no, adozione di pratiche “agile”, dinamiche di gruppo, spunti per il prossimo sprint, etc.
 ## Sprint \#2
