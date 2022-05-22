@@ -26,15 +26,18 @@ alloggi oltre a poter rispondere ad eventuali recensioni.
 ## Sezione generale
 
 ### Organizzazione repository
+*_documenti:
+*app:
+*static:
 
 ### Strategia di branching
 Dopo una discussione nel meeting, è stato deciso di adottare la strategia "Git Feature Branch Workflow", date anche le dimensioni ridotte del gruppo e del progetto.
 
 ### Product Backlog
-https://github.com/FraMichi/ProgettoTrentinoEventi/blob/main/Milestone_4.pdf
+https://github.com/FraMichi/ProgettoTrentinoEventi/blob/main/_documenti/Milestone_4.pdf
 
 ### Definition of Done
-Durante il primo meeting abbiamo discusso diverse definiton of done, portandoci a queste conclusioni:
+Durante il primo meeting abbiamo discusso diverse "Definiton of Done", portandoci a queste conclusioni:
 * il codice è stato scritto e adeguatamente commentato;
 * il codice è stato testato;
 * il codice è stato caricato sul sistema di controllo di versione distribuito;
@@ -53,11 +56,12 @@ L'obiettivo del primo sprint è quello di creare un'applicazione che fornisca le
 
 ### Sprint Planning
 Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con tabella e burndown chart
-* Manca la user story relativa alla registrazione dell'utente, dunque la inseriamo all'interno dello sviluppo della user story 1. login;
-* Per quanto riguarda la pagina di selezione del periodo per la ricerca di eventi/alloggi realizzeremo una prima versione in cui l'utente può selezionare la data di inizio e la data di fine e, se alla fine del secondo sprint avremo tempo, realizzeremo la selezione del periodo direttamente sul calendario;
+Durante lo Sprint Planning siamo giunti alla conclusione che:
+* Manca la user story relativa alla registrazione dell'utente, dunque verrà inserita all'interno dello sviluppo della User Story 1. login;
+* Per la pagina di selezione del periodo per la ricerca di eventi/alloggi realizzeremo una prima versione in cui l'utente può selezionare la data di inizio e la data di fine e, se alla fine del secondo sprint avremo tempo, realizzeremo la selezione del periodo direttamente sul calendario;
 * Gli alloggi verranno inizialmente considerati singolarmente, successivamente daremo al gestore la possibilità di caricare più alloggi dello stesso tipo (es. camere di albergo);
 
-https://docs.google.com/spreadsheets/d/1Z17mLM6Kz3b_PHHOSKuqEDz9Aw28E8fes8xOSAoQhUc/edit#gid=0 link allo Sprint Backlog
+Link allo Sprint Backlog: https://docs.google.com/spreadsheets/d/1Z17mLM6Kz3b_PHHOSKuqEDz9Aw28E8fes8xOSAoQhUc/edit#gid=0
 
 ### Test cases
 https://docs.google.com/spreadsheets/d/1p9AnrNMJFAwSGqOuNDfyCm3Yj9SDCEVMBXUv4jGU-jQ/
