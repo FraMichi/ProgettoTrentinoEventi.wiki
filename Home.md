@@ -60,7 +60,7 @@ Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con
 https://docs.google.com/spreadsheets/d/1Z17mLM6Kz3b_PHHOSKuqEDz9Aw28E8fes8xOSAoQhUc/edit#gid=0 link allo Sprint Backlog
 
 ### Test cases
-Inserire link allo spreadsheet dei test cases per lo sprint
+https://docs.google.com/spreadsheets/d/1p9AnrNMJFAwSGqOuNDfyCm3Yj9SDCEVMBXUv4jGU-jQ/
 ### Sprint review
 Commentare aspetti rilevanti del meeting: demo e discussione successiva
 ### Product Backlog refinement
