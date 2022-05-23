@@ -67,7 +67,8 @@ Link allo Sprint Backlog: https://docs.google.com/spreadsheets/d/1Z17mLM6Kz3b_PH
 https://docs.google.com/spreadsheets/d/1p9AnrNMJFAwSGqOuNDfyCm3Yj9SDCEVMBXUv4jGU-jQ/
 
 ### Sprint review
-Durante l'ultimo meeting dello Sprint 1 abbiamo appurato che delle 10 User Story che avevamo inserito nel primo Sprint, solo 8 soddisfano la Definition of Done e quindi possono considerarsi completate. Le restanti due "8. Disiscrizione eventi" e "10. Annullare prenotazione alloggi" sono state in parte implementate, ma dato che non sono completamente funzionanti e bisogna risolvere ancora alcuni errori, abbiamo deciso di finire di svilupparle nello Sprint 2 in modo da poter consegnare alla fine dello Sprint 1 un prodotto funzionante.
+Durante l'ultimo meeting dello Sprint 1 abbiamo appurato che delle 10 User Story che avevamo inserito nel primo Sprint, solo 8 soddisfano la Definition of Done e quindi possono considerarsi completate. Le restanti due "8. Disiscrizione eventi" e "10. Annullare prenotazione alloggi" sono state in parte implementate, ma dato che non sono completamente funzionanti e bisogna risolvere ancora alcuni errori, abbiamo deciso di finire di svilupparle nello Sprint 2 in modo da poter consegnare alla fine dello Sprint 1 un prodotto funzionante. 
+Viene inoltre rimandata l'implementazione dei test cases stabiliti durante lo Sprint 1 allo Sprint 2.
 
 ### Product Backlog refinement
 Abbiamo seguito passo a passo ciò che avevamo inserito nel Project Backlog rispettando la "Importance" assegnata alle User Story; ci siamo però resi conto che mancava la User Story dedicata alla registrazione e quindi l'abbiamo inserita nella User Story 1 del Login. Inoltre, riguardando il Product Backlog nell'ultimo meeting dello Sprint 1, abbiamo notato che mancava una User Story relativa a una funzione che andremo ad implementare nello Sprint 2: le recensioni; manca infatti la possibilità da parte dell'utente di voler eliminare una recensione già scritta. 
