@@ -58,8 +58,8 @@ L'obiettivo del primo sprint è quello di creare un'applicazione che fornisca le
 
 Durante lo Sprint Planning siamo giunti alla conclusione che:
 * Manca la user story relativa alla registrazione dell'utente, dunque verrà inserita all'interno dello sviluppo della User Story 1. login;
-* Per la pagina di selezione del periodo per la ricerca di eventi/alloggi realizzeremo una prima versione in cui l'utente può selezionare la data di inizio e la data di fine e, se alla fine del secondo sprint avremo tempo, realizzeremo la selezione del periodo direttamente sul calendario;
-* Gli alloggi verranno inizialmente considerati singolarmente, successivamente daremo al gestore la possibilità di caricare più alloggi dello stesso tipo (es. camere di albergo);
+* Per la pagina di selezione del periodo per la ricerca di eventi/alloggi realizzeremo una prima versione in cui l'utente può selezionare la data di inizio e la data di fine e, se alla fine del secondo sprint avremo tempo, realizzeremo la selezione del periodo direttamente sul calendario (è una feature che verrà implementata interamente nello Sprint 2);
+* Gli alloggi verranno inizialmente considerati singolarmente e, se alla fine del secondo sprint avremo tempo, daremo al gestore la possibilità di caricare più alloggi dello stesso tipo (es. camere di albergo).
 
 Link allo Sprint Backlog: https://docs.google.com/spreadsheets/d/1Z17mLM6Kz3b_PHHOSKuqEDz9Aw28E8fes8xOSAoQhUc/edit#gid=0
 
