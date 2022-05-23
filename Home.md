@@ -40,6 +40,7 @@ https://github.com/FraMichi/ProgettoTrentinoEventi/blob/main/_documenti/Mileston
 
 ### Definition of Done
 Durante il primo meeting abbiamo discusso diverse "Definiton of Done", arrivando a queste conclusioni:
+
 * il codice è stato scritto e adeguatamente commentato;
 * il codice è stato testato;
 * il codice è stato caricato sul sistema di controllo di versione distribuito;
@@ -50,6 +51,7 @@ Durante il primo meeting abbiamo discusso diverse "Definiton of Done", arrivando
 
 ### Goal
 L'obiettivo del primo sprint è quello di creare un'applicazione che fornisca le funzionalità minime. In particolare:
+
 * la possibilità di effettuare il login/logout;
 * la possibilità ai gestori di caricare alloggi ed eventi;
 * la possibilità agli utenti di visualizzarli;
@@ -59,6 +61,7 @@ L'obiettivo del primo sprint è quello di creare un'applicazione che fornisca le
 ### Sprint Planning
 
 Durante lo Sprint Planning siamo giunti alla conclusione che:
+
 * Manca la user story relativa alla registrazione dell'utente, dunque verrà inserita all'interno dello sviluppo della User Story 1. login;
 * Per la pagina di selezione del periodo per la ricerca di eventi/alloggi realizzeremo una prima versione in cui l'utente può selezionare la data di inizio e la data di fine e, se alla fine del secondo sprint avremo tempo, realizzeremo la selezione del periodo direttamente sul calendario (è una feature che verrà implementata interamente nello Sprint 2);
 * Gli alloggi verranno inizialmente considerati singolarmente e, se alla fine del secondo sprint avremo tempo, daremo al gestore la possibilità di caricare più alloggi dello stesso tipo (es. camere di albergo).
