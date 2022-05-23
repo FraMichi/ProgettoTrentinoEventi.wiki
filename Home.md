@@ -28,8 +28,8 @@ alloggi oltre a poter rispondere ad eventuali recensioni.
 ### Organizzazione repository
 * _documenti: contiene documenti relativi al progetto;
 * app: cartella che contiene 
-* * le implementazioni delle varie api;
-* * cartella models: contiene i modelli usati da Mongoose per interfacciarsi con il DB;
+  * le implementazioni delle varie api;
+  * cartella models: contiene i modelli usati da Mongoose per interfacciarsi con il DB;
 * static: contiene le pagine statiche del progetto e il file "script.js" che contiene le funzioni JS utilizzate da tali pagine;
 
 ### Strategia di branching
