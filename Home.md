@@ -26,9 +26,9 @@ alloggi oltre a poter rispondere ad eventuali recensioni.
 ## Sezione generale
 
 ### Organizzazione repository
-*_documenti:
-*app:
-*static:
+* _documenti:
+* app:
+* static:
 
 ### Strategia di branching
 Dopo una discussione nel meeting, è stato deciso di adottare la strategia "Git Feature Branch Workflow", date anche le dimensioni ridotte del gruppo e del progetto.
@@ -55,7 +55,6 @@ L'obiettivo del primo sprint è quello di creare un'applicazione che fornisca le
 * la possibilità agli utenti di prenotare/annullare prenotazione degli alloggi.
 
 ### Sprint Planning
-Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con tabella e burndown chart
 
 Durante lo Sprint Planning siamo giunti alla conclusione che:
 * Manca la user story relativa alla registrazione dell'utente, dunque verrà inserita all'interno dello sviluppo della User Story 1. login;
@@ -66,12 +65,14 @@ Link allo Sprint Backlog: https://docs.google.com/spreadsheets/d/1Z17mLM6Kz3b_PH
 
 ### Test cases
 https://docs.google.com/spreadsheets/d/1p9AnrNMJFAwSGqOuNDfyCm3Yj9SDCEVMBXUv4jGU-jQ/
-### Sprint review
-Commentare aspetti rilevanti del meeting: demo e discussione successiva
-### Product Backlog refinement
-Commentare aspetti rilevanti del meeting e variazioni al product backlog
 
-* Manca la user story relativa all'eliminazione di una recensione, il turista potrebbe voler eliminare una recensione dopo averla pubblicata;
+### Sprint review
+Durante l'ultimo meeting dello Sprint 1 abbiamo appurato che, proprio come ci eravamo prefissati, siamo riusciti a implementare tutte le user stories e i task del primo Sprint Backlog.
+
+### Product Backlog refinement
+Abbiamo seguito passo a passo ciò che avevamo inserito nel Project Backlog rispettando l'importanza delle User Story; ci siamo però resi conto che mancava la User Story dedicata alla registrazione e quindi l'abbiamo inserita nella User Story 1 del Login. Inoltre, riguardando il Product Backlog nell'ultimo meeting dello Sprint 1, abbiamo notato che mancava una User Story relativa a una funzione che andremo ad implementare nello Sprint 2: le recensioni; manca infatti la possibilità da parte dell'utente di voler eliminare una recensione già scritta.
+
 ### Sprint retrospective
-Commentare conclusioni del meeting, cosa ha funzionato, cosa no, adozione di pratiche “agile”, dinamiche di gruppo, spunti per il prossimo sprint, etc.
+La scelta della tipologia di branching si è rivelata ottima per il nostro gruppo: ognuno ha lavorato su una feature diversa in modo da permettere a tutti quanti di imparare ogni singolo passaggio necessario per la creazione di una Web Service. Questo però ha creato un ritardo nel lavoro dei primi due giorni dello Sprint proprio perchè ci siamo imbattuti in nozioni che molti di noi non conoscevano (come ad esempio l'utilizzo di Express e di MongoDB), ma, nonostante questo ritardo sulla tabella di marcia, una volta imparati questi nuovi concetti abbiamo recuperato il ritmo.
+
 ## Sprint \#2
