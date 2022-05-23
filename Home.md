@@ -26,9 +26,11 @@ alloggi oltre a poter rispondere ad eventuali recensioni.
 ## Sezione generale
 
 ### Organizzazione repository
-* _documenti:
-* app:
-* static:
+* _documenti: contiene documenti relativi al progetto;
+* app: cartella che contiene 
+* * le implementazioni delle varie api;
+* * cartella models: contiene i modelli usati da Mongoose per interfacciarsi con il DB;
+* static: contiene le pagine statiche del progetto e il file "script.js" che contiene le funzioni JS utilizzate da tali pagine;
 
 ### Strategia di branching
 Dopo una discussione nel meeting iniziale, è stato deciso di adottare una strategia "Git Feature Branch Workflow" leggermente modificata: ogni membro del team si creerà un branch locale personale dal master su cui creerà a sua volta i branch delle proprie features. Una volta completate tali features, queste verranno incorporate all'interno del branch personale. Al momento di caricare le proprie modifiche sul master, si incorporerà quest'ultimo all'interno del branch locale personale, in modo da non causare conflitti sul master. Una volta risolti eventuali conflitti e/o problemi sul branch locale, si effettuerà il merge del branch locale sul master e si procederà con il push sul repository condiviso. In questo modo, il master conterrà soltanto codice funzionante.
