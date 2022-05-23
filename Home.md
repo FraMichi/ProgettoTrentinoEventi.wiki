@@ -31,13 +31,13 @@ alloggi oltre a poter rispondere ad eventuali recensioni.
 * static:
 
 ### Strategia di branching
-Dopo una discussione nel meeting, è stato deciso di adottare la strategia "Git Feature Branch Workflow", date anche le dimensioni ridotte del gruppo e del progetto.
+Dopo una discussione nel meeting iniziale, è stato deciso di adottare la strategia "Git Feature Branch Workflow", date anche le dimensioni ridotte del gruppo e del progetto.
 
 ### Product Backlog
 https://github.com/FraMichi/ProgettoTrentinoEventi/blob/main/_documenti/Milestone_4_estesa.pdf
 
 ### Definition of Done
-Durante il primo meeting abbiamo discusso diverse "Definiton of Done", portandoci a queste conclusioni:
+Durante il primo meeting abbiamo discusso diverse "Definiton of Done", arrivando a queste conclusioni:
 * il codice è stato scritto e adeguatamente commentato;
 * il codice è stato testato;
 * il codice è stato caricato sul sistema di controllo di versione distribuito;
@@ -70,9 +70,9 @@ https://docs.google.com/spreadsheets/d/1p9AnrNMJFAwSGqOuNDfyCm3Yj9SDCEVMBXUv4jGU
 Durante l'ultimo meeting dello Sprint 1 abbiamo appurato che, proprio come ci eravamo prefissati, siamo riusciti a implementare tutte le user stories e i task del primo Sprint Backlog.
 
 ### Product Backlog refinement
-Abbiamo seguito passo a passo ciò che avevamo inserito nel Project Backlog rispettando l'importanza delle User Story; ci siamo però resi conto che mancava la User Story dedicata alla registrazione e quindi l'abbiamo inserita nella User Story 1 del Login. Inoltre, riguardando il Product Backlog nell'ultimo meeting dello Sprint 1, abbiamo notato che mancava una User Story relativa a una funzione che andremo ad implementare nello Sprint 2: le recensioni; manca infatti la possibilità da parte dell'utente di voler eliminare una recensione già scritta.
+Abbiamo seguito passo a passo ciò che avevamo inserito nel Project Backlog rispettando la "Importance" assegnata alle User Story; ci siamo però resi conto che mancava la User Story dedicata alla registrazione e quindi l'abbiamo inserita nella User Story 1 del Login. Inoltre, riguardando il Product Backlog nell'ultimo meeting dello Sprint 1, abbiamo notato che mancava una User Story relativa a una funzione che andremo ad implementare nello Sprint 2: le recensioni; manca infatti la possibilità da parte dell'utente di voler eliminare una recensione già scritta.
 
 ### Sprint retrospective
-La scelta della tipologia di branching si è rivelata ottima per il nostro gruppo: ognuno ha lavorato su una feature diversa in modo da permettere a tutti quanti di imparare ogni singolo passaggio necessario per la creazione di una Web Service. Questo però ha creato un ritardo nel lavoro dei primi due giorni dello Sprint proprio perchè ci siamo imbattuti in nozioni che molti di noi non conoscevano (come ad esempio l'utilizzo di Express e di MongoDB), ma, nonostante questo ritardo sulla tabella di marcia, una volta imparati questi nuovi concetti abbiamo recuperato il ritmo.
+La scelta della tipologia di branching si è rivelata ottima per il nostro gruppo: ognuno ha lavorato su una feature diversa in modo da permettere a tutti quanti di imparare ogni singolo passaggio necessario per la creazione di una Web Service. Questo però ha creato un ritardo nel lavoro dei primi due giorni dello Sprint proprio perchè ci siamo imbattuti in nozioni che molti di noi non conoscevano (come ad esempio l'utilizzo di Express e di MongoDB), ma, nonostante questo ritardo sulla tabella di marcia, una volta imparati i nuovi concetti abbiamo recuperato il ritmo.
 
 ## Sprint \#2
