@@ -34,7 +34,7 @@ alloggi oltre a poter rispondere ad eventuali recensioni.
 Dopo una discussione nel meeting, è stato deciso di adottare la strategia "Git Feature Branch Workflow", date anche le dimensioni ridotte del gruppo e del progetto.
 
 ### Product Backlog
-https://github.com/FraMichi/ProgettoTrentinoEventi/blob/main/_documenti/Milestone_4.pdf
+https://github.com/FraMichi/ProgettoTrentinoEventi/blob/main/_documenti/Milestone_4_estesa.pdf
 
 ### Definition of Done
 Durante il primo meeting abbiamo discusso diverse "Definiton of Done", portandoci a queste conclusioni:
