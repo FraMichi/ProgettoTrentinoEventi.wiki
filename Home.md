@@ -56,6 +56,7 @@ L'obiettivo del primo sprint è quello di creare un'applicazione che fornisca le
 
 ### Sprint Planning
 Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con tabella e burndown chart
+
 Durante lo Sprint Planning siamo giunti alla conclusione che:
 * Manca la user story relativa alla registrazione dell'utente, dunque verrà inserita all'interno dello sviluppo della User Story 1. login;
 * Per la pagina di selezione del periodo per la ricerca di eventi/alloggi realizzeremo una prima versione in cui l'utente può selezionare la data di inizio e la data di fine e, se alla fine del secondo sprint avremo tempo, realizzeremo la selezione del periodo direttamente sul calendario;
