@@ -88,12 +88,11 @@ L'obiettivo del secondo sprint è quello di aggiungere delle funzionalità all'a
 
 * la possibilità agli utenti di visualizzare le proprie iscrizioni ad alloggi ed eventi;
 * la possibilità agli utenti di filtrare la ricerca di alloggi ed eventi;
-* la possibilità agli utenti di visualizzare le recensioni;
-* la possibilità agli utenti di scrivere recensioni;
-* la possibilità agli utenti di rispondere a recensioni;
+* la possibilità agli utenti di visualizzare e scrivere le recensioni;
 * la possibilità agli utenti di eliminare le proprie recensioni;
-* la possibilità agli utenti di eliminare le proprie prenotazioni/iscrizioni ad alloggi/eventi;
+* la possibilità ai gestori di rispondere alle recensioni;
 * la possibilità ai gestori di visualizzare gli alloggi ed eventi caricati;
+* la possibilità ai gestori di eliminare gli alloggi ed eventi caricati;
 * la possibilità ai gestori di visualizzare le iscrizioni agli alloggi ed eventi caricati;
 * la possibilità agli utenti di visualizzare gli orari dei trasporti.
 
@@ -101,7 +100,7 @@ Dal primo sprint rimane da completare la possibilità agli utenti di prenotare/a
 
 ### Sprint Planning
 
-Link allo Sprint Backlog: https://docs.google.com/spreadsheets/d/1ZVttIWu0vuH5V9sb4286tb3tGIETxbB-gJZynBLlfYc/edit?usp=sharing
+Link allo Sprint Backlog: https://docs.google.com/spreadsheets/d/1ZVttIWu0vuH5V9sb4286tb3tGIETxbB-gJZynBLlfYc
 
 ### Test cases
 https://docs.google.com/spreadsheets/d/1p9AnrNMJFAwSGqOuNDfyCm3Yj9SDCEVMBXUv4jGU-jQ/
