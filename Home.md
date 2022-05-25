@@ -81,3 +81,19 @@ Abbiamo seguito passo a passo ciò che avevamo inserito nel Project Backlog risp
 ### Sprint retrospective
 La scelta della tipologia di branching si è rivelata ottima per il nostro gruppo: ognuno ha lavorato su una feature diversa in modo da permettere a tutti quanti di imparare ogni singolo passaggio necessario per la creazione di una Web Service. Questo però ha creato un ritardo nel lavoro dei primi due giorni dello Sprint 1 proprio perchè ci siamo imbattuti in nozioni che molti di noi non conoscevano (come ad esempio l'utilizzo di Express e di MongoDB), ma, nonostante questo ritardo sulla tabella di marcia, una volta imparati i nuovi concetti abbiamo recuperato il ritmo.
 
+## Sprint \#1
+
+### Goal
+
+### Sprint Planning
+
+Link allo Sprint Backlog: https://docs.google.com/spreadsheets/d/1ZVttIWu0vuH5V9sb4286tb3tGIETxbB-gJZynBLlfYc/edit?usp=sharing
+
+### Test cases
+https://docs.google.com/spreadsheets/d/1p9AnrNMJFAwSGqOuNDfyCm3Yj9SDCEVMBXUv4jGU-jQ/
+
+### Sprint review
+
+### Product Backlog refinement
+
+### Sprint retrospective
