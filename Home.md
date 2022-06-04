@@ -116,11 +116,11 @@ Dopo una attenta discussione abbiamo deciso di apportare le seguenti modifiche a
 
 * incentrarsi più sulle API tralasciando tutte le componenti di interfaccia grafica non necessarie;
 * togliere la User Story "13. visualizzare orari trasporti" in quanto non legata al discorso API;
-* permettere ad entrambe le tipologie di utente di iscriversi ad eventi/alloggi, e di conseguenza di poter effettuare tutte le azioni collegate;
+* permettere ad entrambe le tipologie di utente di iscriversi ad eventi/alloggi, e, di conseguenza, poter effettuare tutte le azioni collegate;
 * permettere agli utenti di scrivere più di una recensione per un singolo evento/alloggio.
 
 ### Sprint retrospective
-Come per il primo Sprint, anche per il secondo la strategia di branching si è rivelata ottima. Per quanto riguarda la tabella dei Test Case, durante l'implementazione degli stessi, ci siamo resi conto che la loro descrizione era troppo incentrata sull'interfaccia grafica. Abbiamo quindi deciso di scrivere la definizione dei Test Case più orientata alle API, tralasciando il discorso interfaccia grafica in quanto non obiettivo principale del progetto.
+Come per il primo Sprint, anche per il secondo la strategia di branching si è rivelata ottima. Per quanto riguarda la tabella dei Test Case, durante l'implementazione degli stessi, ci siamo resi conto che la loro descrizione era troppo incentrata sull'interfaccia grafica. Abbiamo quindi deciso di scrivere la definizione dei Test Case più orientata alle API, tralasciando il discorso GUI in quanto non obiettivo principale del progetto.
 
 
 ## Sezione finale
