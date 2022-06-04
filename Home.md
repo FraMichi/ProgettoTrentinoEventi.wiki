@@ -103,7 +103,7 @@ Dal primo sprint rimane da completare la possibilità agli utenti di prenotare/a
 Link allo Sprint Backlog: https://docs.google.com/spreadsheets/d/1ZVttIWu0vuH5V9sb4286tb3tGIETxbB-gJZynBLlfYc
 
 ### Test cases
-https://docs.google.com/spreadsheets/d/1p9AnrNMJFAwSGqOuNDfyCm3Yj9SDCEVMBXUv4jGU-jQ/
+https://docs.google.com/spreadsheets/d/1lWRvWYwIVHQZcwg2c9wX1fhd63MX5tiwghvEN4InGnc/edit?usp=sharing
 
 ### Sprint review
 A circa metà dello Sprint 2 abbiamo deciso di togliere la User Story "13. visualizzare orari trasporti" in quanto non legata al discorso API.
