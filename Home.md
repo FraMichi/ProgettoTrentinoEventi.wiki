@@ -114,6 +114,4 @@ Abbiamo inoltre deciso di utilizzare la sezione "Issues" per la parte di Human T
 ### Product Backlog refinement
 
 
-Abbiamo seguito passo a passo ciò che avevamo inserito nel Project Backlog rispettando la "Importance" assegnata alle User Story; ci siamo però resi conto che mancava la User Story dedicata alla registrazione e quindi l'abbiamo inserita nella User Story 1 del Login. Inoltre, riguardando il Product Backlog nell'ultimo meeting dello Sprint 1, abbiamo notato che mancava una User Story relativa a una funzione che andremo ad implementare nello Sprint 2: le recensioni; manca infatti la possibilità da parte dell'utente di voler eliminare una recensione già scritta. 
-
 ### Sprint retrospective
