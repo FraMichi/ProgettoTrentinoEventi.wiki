@@ -106,12 +106,23 @@ Link allo Sprint Backlog: https://docs.google.com/spreadsheets/d/1ZVttIWu0vuH5V9
 https://docs.google.com/spreadsheets/d/1lWRvWYwIVHQZcwg2c9wX1fhd63MX5tiwghvEN4InGnc/edit?usp=sharing
 
 ### Sprint review
-A circa metà dello Sprint 2 abbiamo deciso di togliere la User Story "13. visualizzare orari trasporti" in quanto non legata al discorso API.
+
 Dunque delle restanti 15 User Story che avevamo inserito nel secondo Sprint, * soddisfano la Definition of Done e quindi possono considerarsi completate.
-Ogni partecipante ha implementato minimo due Test Cases relativi alle feature che ha implementato nei due Sprint.
+Ogni membro del team ha inserito nella tabella dei Test Case tutti i test relativi alle feature implementate nel secondo Sprint, nonostante ciò, per questioni tempistiche, ogni membro del team ha implementato i Test Case relativi a due User Stories da lui implementate.
+Per quanto riguarda la pratica di Human Testing, ci siamo serviti della sezione "Issues" di Github: durante il controllo del codice degli altri membri del team, ognuno ha creato degli Issue per ogni problema riscontrato, in modo che l'autore del codice potesse poi implementare le correzioni.
 Abbiamo inoltre deciso di utilizzare la sezione "Issues" per la parte di Human Testing, abbiamo inserito lì i problemi trovati analizzando il codice scritto dagli altri compagni in modo che loro potessere poi correggerli.
 
 ### Product Backlog refinement
+Dopo una attenta discussione abbiamo deciso di apportare le seguenti modifiche al product backlog:
 
+* togliere la User Story "13. visualizzare orari trasporti" in quanto non legata al discorso API;
+* permettere ad entrambe le tipologie di utente di iscriversi ad eventi/alloggi, e di conseguenza di poter effettuare tutte le azioni collegate;
+* permettere agli utenti di scrivere più di una recensione per un singolo evento/alloggio.
 
 ### Sprint retrospective
+Come per il primo Sprint, anche per il secondo la strategia di branching si è rivelata ottima. Per quanto riguarda la tabella dei Test Case, abbiamo deciso di scriverla più incentrata verso le API, tralasciando il discorso interfaccia grafica.
+
+## Sezione finale
+
+### Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato
+### Conclusioni
