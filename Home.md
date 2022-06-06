@@ -107,7 +107,7 @@ https://docs.google.com/spreadsheets/d/1lWRvWYwIVHQZcwg2c9wX1fhd63MX5tiwghvEN4In
 
 ### Sprint review
 
-Dunque delle restanti 15 User Story che avevamo inserito nel secondo Sprint, * soddisfano la Definition of Done e quindi possono considerarsi completate.
+Delle restanti 15 User Story che avevamo inserito nel secondo Sprint, * soddisfano la Definition of Done e quindi possono considerarsi completate.
 Ogni membro del team ha inserito nella tabella dei Test Case tutti i test relativi alle features implementate nel secondo Sprint, nonostante ciò, per questioni tempistiche, ogni membro del team ha implementato i Test Case relativi a due User Stories da lui implementate.
 Per quanto riguarda la pratica di Human Testing, ci siamo serviti della sezione "Issues" di Github: durante il controllo del codice degli altri membri del team, ognuno ha creato degli Issue per ogni problema riscontrato, in modo che l'autore del codice potesse poi implementare le correzioni.
 
