@@ -36,7 +36,7 @@ alloggi oltre a poter rispondere ad eventuali recensioni.
 Dopo una discussione nel meeting iniziale, è stato deciso di adottare una strategia "Git Feature Branch Workflow" leggermente modificata: ogni membro del team si creerà un branch locale personale dal master su cui creerà a sua volta i branch delle proprie features. Una volta completate tali features, queste verranno incorporate all'interno del branch personale. Al momento di caricare le proprie modifiche sul master, si incorporerà quest'ultimo all'interno del branch locale personale, in modo da non causare conflitti sul master. Una volta risolti eventuali conflitti e/o problemi sul branch locale, si effettuerà il merge del branch locale sul master e si procederà con il push sul repository condiviso. In questo modo, il master conterrà soltanto codice funzionante.
 
 ### Product Backlog
-https://github.com/FraMichi/ProgettoTrentinoEventi/blob/main/_documenti/Milestone_4_estesa.pdf
+https://github.com/FraMichi/ProgettoTrentinoEventi/blob/main/_documenti/Product%20Backlog.pdf
 
 ### Definition of Done
 Durante il primo meeting abbiamo discusso diverse "Definiton of Done", arrivando a queste conclusioni:
@@ -135,4 +135,4 @@ Come per il primo Sprint, anche per il secondo la strategia di branching si è r
 ![temp drawio](https://user-images.githubusercontent.com/104492017/172403381-3a655420-ea21-4c6a-8736-bf1fbcf875b4.png)
 
 ### Conclusioni
-
+Nonostante manchino ancora alcune componenti che avevamo deciso di inserire all'inizio, siamo comunque soddisfatti di come abbiamo sviluppato il nostro lavoro. Realizzare il progetto ci ha permesso di capire cosa vuol dire lavorare in team e soprattutto ci ha insegnato ad utilizzare strumenti utili per la progettazione e lo sviluppo di software.
