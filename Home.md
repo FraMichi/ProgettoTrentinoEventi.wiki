@@ -125,7 +125,7 @@ Dopo una attenta discussione abbiamo deciso di apportare le seguenti modifiche a
 * permettere agli utenti di scrivere più di una recensione per un singolo evento/alloggio.
 
 ### Sprint retrospective
-Come per il primo Sprint, anche per il secondo la strategia di branching si è rivelata ottima. Per quanto riguarda la tabella dei Test Case, durante l'implementazione degli stessi, ci siamo resi conto che la loro descrizione era troppo incentrata sull'interfaccia grafica. Abbiamo quindi deciso di scrivere la definizione dei Test Case più orientata alle API, tralasciando il discorso GUI in quanto non obiettivo principale del progetto.
+Come per il primo Sprint, anche per il secondo la strategia di branching si è rivelata ottima, nonostante ci siano stati alcuni problemi alla fine dello Sprint2. Per quanto riguarda la tabella dei Test Case, durante l'implementazione degli stessi, ci siamo resi conto che la loro descrizione era troppo incentrata sull'interfaccia grafica. Abbiamo quindi deciso di scrivere la definizione dei Test Case più orientata alle API, tralasciando il discorso GUI in quanto non obiettivo principale del progetto.
 
 
 ## Sezione finale
