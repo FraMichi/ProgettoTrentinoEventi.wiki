@@ -130,4 +130,8 @@ Come per il primo Sprint, anche per il secondo la strategia di branching si è r
 ## Sezione finale
 
 ### Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato
+
+![temp drawio](https://user-images.githubusercontent.com/104492017/172403381-3a655420-ea21-4c6a-8736-bf1fbcf875b4.png)
+
 ### Conclusioni
+
