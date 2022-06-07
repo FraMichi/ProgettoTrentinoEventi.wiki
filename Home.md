@@ -111,7 +111,8 @@ Delle 17 User Story che avevamo inserito nel secondo Sprint:
 
 * 15 soddisfano la Definition of Done e quindi possono considerarsi completate;
 * la "13. visualizzare orari trasporti" è stata eliminata;
-* la "25. eliminare recensioni" non soddisfa la Definition of Done.
+* la "25. eliminare recensioni" non soddisfa la Definition of Done, pertanto sarà implementata in uno Sprint successivo.
+
 Ogni membro del team ha inserito nella tabella dei Test Case tutti i test relativi alle features implementate nel secondo Sprint, nonostante ciò, per questioni di tempistiche, abbiamo deciso che ogni membro del team avrebbe dovuto implementatare i Test Case relativi a due sue User Stories.
 Per quanto riguarda la pratica di Human Testing, ci siamo serviti della sezione "Issues" di Github: durante il controllo del codice degli altri membri del team, ognuno ha creato degli Issue per ogni problema riscontrato, in modo che l'autore del codice potesse poi implementare le correzioni.
 
